@@ -1,0 +1,12 @@
+import java.util.Random;
+
+public class MCSGrowth {
+
+    static class Result {
+        long max;
+        long count;
+        Result(long max, long count) { 
+            this.max = max; 
+            this.count = count; 
+        }
+    }
